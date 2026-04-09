@@ -1,0 +1,24 @@
+{
+  "name": "repo-sage-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "gitagent definition for Repo Sage (hackathon demo + gitclaw runtime)",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/normalize-skill-line-endings.mjs && gitagent validate",
+    "info": "gitagent info",
+    "demo": "node demo/run.mjs"
+  },
+  "devDependencies": {
+    "@open-gitagent/gitagent": "^0.1.9"
+  },
+  "dependencies": {
+    "clawless": "^0.3.7",
+    "gitclaw": "^1.3.3"
+  },
+  "overrides": {
+    "@googleworkspace/cli": "0.22.5",
+    "minimatch": "^10.2.5",
+    "brace-expansion": "^5.0.5"
+  }
+}
